@@ -1,5 +1,7 @@
 #! /usr/bin/env python3
 
+import utils.transport
+import utils.session
 from pathlib import Path
 import subprocess
 import os
